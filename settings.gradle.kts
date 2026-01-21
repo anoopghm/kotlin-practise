@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /*
  * Copyright (C) 2023 The Android Open Source Project
  *
@@ -19,6 +20,19 @@ pluginManagement {
         gradlePluginPortal()
         google()
         mavenCentral()
+=======
+pluginManagement {
+    repositories {
+        google {
+            content {
+                includeGroupByRegex("com\\.android.*")
+                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("androidx.*")
+            }
+        }
+        mavenCentral()
+        gradlePluginPortal()
+>>>>>>> 67efde448488dec9453590c6312ea53a7e85944b
     }
 }
 dependencyResolutionManagement {
@@ -28,5 +42,12 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
+<<<<<<< HEAD
 rootProject.name = "Tip Time"
 include(":app")
+=======
+
+rootProject.name = "DiceRoller"
+include(":app")
+ 
+>>>>>>> 67efde448488dec9453590c6312ea53a7e85944b
